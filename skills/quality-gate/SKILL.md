@@ -48,7 +48,7 @@ The patterns live in the scanner rather than in this skill, so it can't drift fr
 
 Report E2E results (passing/total, how many new tests were mutation-verified) and the three security results together, then a clear verdict: ready to complete, or what has to be fixed first.
 
-**Be honest.** If something is wrong, say so plainly and don't rationalize it away. The user is trusting this gate to mean something.
+If any phase failed, was skipped, or couldn't run, the verdict says so plainly — the user is trusting this gate to mean something.
 
 ## Afterwards
 

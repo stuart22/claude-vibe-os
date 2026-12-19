@@ -18,7 +18,7 @@ When coverage is sufficient, summarize what you're about to write and let them f
 
 ## Areas to cover
 
-Maximum coverage — use judgment about which apply.
+Cover the areas that fit the scope you calibrated above.
 
 **Product core** — What problem, for whom? Core value vs. alternatives (including doing nothing)? What does success look like in 6 and 12 months? Monetization or growth strategy?
 
