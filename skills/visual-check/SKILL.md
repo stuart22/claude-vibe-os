@@ -7,7 +7,7 @@ description: "Activate after implementing any user-visible change (UI component,
 
 You just built something the user will see. **Look at it yourself before telling them it's ready.**
 
-Use the Playwright MCP browser tools — you drive a real browser and see the result. This is not the Playwright test runner; that's automated regression testing, handled by `vibe-os:quality-gate`.
+Use whichever browser tool you have that can drive a page and take screenshots (the Playwright MCP, for example) — you see the real result. This is not the Playwright test runner; that's automated regression testing, handled by `vibe-os:quality-gate`. If no browser tool is available, tell the user the visual check couldn't run instead of presenting the change as checked.
 
 ## Process
 

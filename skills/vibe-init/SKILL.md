@@ -9,11 +9,7 @@ Turns an empty directory into a project ready to build: discovery docs, a tech s
 
 ## Preflight
 
-1. **Superpowers check.** This project's workflow references Superpowers skills by name. Verify it's installed:
-   ```bash
-   ls -d ~/.claude/plugins/cache/*/superpowers* 2>/dev/null
-   ```
-   If nothing is found, tell the user to install it and wait:
+1. **Superpowers check.** This project's workflow references Superpowers skills by name. It's installed and enabled if `superpowers:*` skills appear among your available skills. If they don't, tell the user to install it and wait:
    ```
    /plugin marketplace add obra/superpowers-marketplace
    /plugin install superpowers@superpowers-marketplace
